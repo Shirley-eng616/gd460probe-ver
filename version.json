@@ -1,15 +1,16 @@
 {
-  "versionCode": 90,
-  "versionName": "0.75.0",
-  "publishedAt": "2026-12-05",
+  "versionCode": 100,
+  "versionName": "0.76.9",
+  "publishedAt": "2026-12-06",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.75.0-b90-debug.apk",
-  "apkSha256": "5c0bf6fd2ff7d5d6102032718dc460aa89c4c86e6cbd1eca64c578a4bfe2a068",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.76.9-b100-debug.apk",
+  "apkSha256": "e860f8f079c3d297555582041c7bb598d03af046d83cb6e083b10598b8fa586d",
   "changelog": [
-    "更新弹窗新增「立即更新」：点击后下载 APK、校验签名后拉起系统安装界面，最后一步由用户确认",
-    "安全修复：关闭应用数据云备份，防止新机安装带上旧机 API key 与模型配置",
-    "Agent 能力提升：新增车辆档案只读工具，可按车读扫频曲线给保守微调建议",
-    "L3 扫频标定 + 每车独立声学档案，EQ 窗口按 DSP 段数自适应"
+    "音效页全部卡片补ⓘ说明，诊断页AI调音助手补ⓘ；常驻说明小字全清",
+    "音效页三组四键（手机试听/试听来源/全局联动）改横排一行四个，高度与「扫描连接DSP」一致",
+    "手机音效增强三按钮横排（环绕/对白增强/探测效果器），强度滑块移到下方",
+    "新增九种实时频谱样式，右上角按钮可直接切换",
+    "安全修复：关闭云备份，防止新机安装带上旧机 API key"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
