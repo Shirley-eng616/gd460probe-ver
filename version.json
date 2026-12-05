@@ -3,7 +3,7 @@
   "versionName": "0.75.0",
   "publishedAt": "2026-12-05",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/Shirley-eng616/gd460probe-ver/releases/download/v0.75.0/GD460Probe-v0.75.0-b90-debug.apk",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.75.0-b90-debug.apk",
   "apkSha256": "5c0bf6fd2ff7d5d6102032718dc460aa89c4c86e6cbd1eca64c578a4bfe2a068",
   "changelog": [
     "更新弹窗新增「立即更新」：点击后下载 APK、校验签名后拉起系统安装界面，最后一步由用户确认",
