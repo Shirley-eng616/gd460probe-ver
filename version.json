@@ -1,14 +1,15 @@
 {
-  "versionCode": 110,
-  "versionName": "0.78.6",
+  "versionCode": 111,
+  "versionName": "0.79.0",
   "publishedAt": "2026-12-06",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.78.6-b110-debug.apk",
-  "apkSha256": "f4aad482e4486b1b002eae27263e65e8c907cd70cc25fc8741777464cf1961f6",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.79.0-b111-debug.apk",
+  "apkSha256": "2b6775b82998720858e42a9f977ca83545de58abadef52e62f03231c1ac1a3ed",
   "changelog": [
-    "会话检测与授权：三条绿色授权状态横排到卡片标题下，省两行空间",
-    "所有圆形 ⓘ 说明图标统一调暗一档，深浅主题都更内敛",
-    "界面主题新增 D 跟随系统：系统浅色用 A、系统深色用 B，切换后自动跟随"
+    "新增蓝牙音频实验室：自动探测已连接蓝牙耳机，把耳机音质画到 31 段均衡器上（只显示不写功放）",
+    "耳机音质探测：扫频+麦克风采集出相对响应，画成 31 段 EQ 曲线，仅看形状凹凸",
+    "播放抓取与实时频谱第三音源：授权后抓系统媒体数字音频显示频谱（≠耳机真实发声，DRM 抓不到）",
+    "Android 14+ 播放抓取前台服务适配，避免 MediaProjection 授权异常"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
