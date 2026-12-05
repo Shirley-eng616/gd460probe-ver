@@ -1,16 +1,16 @@
 {
-  "versionCode": 103,
-  "versionName": "0.77.2",
+  "versionCode": 104,
+  "versionName": "0.78.0",
   "publishedAt": "2026-12-06",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.77.2-b103-debug.apk",
-  "apkSha256": "567d22829fd64cd3eaecf6cc0a70b6ee9034738e32ae82364d6a09f838629527",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.78.0-b104-debug.apk",
+  "apkSha256": "602589c824012ecfe9ce8d6aa17c2d7d2c9efb1978ef0b3dea659e5e28518362",
   "changelog": [
-    "诊断页「找回音质」「声学检测」「L3扫频标定」三组三按钮均改横排一行三等分",
-    "诊断页全部操作按钮高度统一36dp，与音效页按钮一致",
-    "设置页按钮尺寸对齐音效页：操作按钮44dp→36dp、横排选项按钮40dp→36dp",
-    "音效页全部卡片补ⓘ说明，诊断页AI调音助手补ⓘ；常驻说明小字全清",
-    "音效页三组四键（手机试听/试听来源/全局联动）改横排一行四个"
+    "实时频谱升级为调音反馈仪表：新增音源按钮，系统混音⇄麦克风实测一键切换，麦克风能看到车机EQ调整后的真实声音",
+    "频谱改对数分箱（复用声学检测FFT工具），低频不再挤在前两柱；加自检AGC与全静音降级",
+    "声学检测/扫频占用麦克风时频谱自动让出；切麦克风走运行时权限申请",
+    "音效页/诊断页/设置页按钮尺寸与排布全面统一36dp",
+    "各卡片标题内嵌圆形ⓘ说明，常驻说明小字全清"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
