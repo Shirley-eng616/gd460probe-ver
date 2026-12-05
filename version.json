@@ -1,12 +1,15 @@
 {
-  "versionCode": 89,
-  "versionName": "0.74.0",
+  "versionCode": 90,
+  "versionName": "0.75.0",
   "publishedAt": "2026-12-05",
   "minVersionCode": 1,
+  "apkUrl": "https://github.com/Shirley-eng616/gd460probe-ver/releases/download/v0.75.0/GD460Probe-v0.75.0-b90-debug.apk",
+  "apkSha256": "5c0bf6fd2ff7d5d6102032718dc460aa89c4c86e6cbd1eca64c578a4bfe2a068",
   "changelog": [
+    "更新弹窗新增「立即更新」：点击后下载 APK、校验签名后拉起系统安装界面，最后一步由用户确认",
     "安全修复：关闭应用数据云备份，防止新机安装带上旧机 API key 与模型配置",
     "Agent 能力提升：新增车辆档案只读工具，可按车读扫频曲线给保守微调建议",
     "L3 扫频标定 + 每车独立声学档案，EQ 窗口按 DSP 段数自适应"
   ],
-  "note": "本文件仅含版本信息，不含 APK 下载地址与任何敏感数据；APK 由开发者本地安装。"
+  "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
