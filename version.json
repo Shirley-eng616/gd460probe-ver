@@ -1,0 +1,11 @@
+{
+  "versionCode": 85,
+  "versionName": "0.70.0",
+  "publishedAt": "2026-12-05",
+  "minVersionCode": 1,
+  "changelog": [
+    "AI 知识库投喂 GitHub 一手资料（调音法 4 条 + 多品牌 DSP 协议 3 条）",
+    "清除模型改为回收站，支持恢复 / 重新编辑 / 彻底删除"
+  ],
+  "note": "本文件仅含版本信息，不含 APK 下载地址与任何敏感数据；APK 由开发者本地安装。"
+}
