@@ -1,16 +1,15 @@
 {
-  "versionCode": 104,
-  "versionName": "0.78.0",
+  "versionCode": 105,
+  "versionName": "0.78.1",
   "publishedAt": "2026-12-06",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.78.0-b104-debug.apk",
-  "apkSha256": "602589c824012ecfe9ce8d6aa17c2d7d2c9efb1978ef0b3dea659e5e28518362",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.78.1-b105-debug.apk",
+  "apkSha256": "a2f40d63867e6713f685c454d73a11f42e8913031be9a3c34f7b50261c30fda2",
   "changelog": [
-    "实时频谱升级为调音反馈仪表：新增音源按钮，系统混音⇄麦克风实测一键切换，麦克风能看到车机EQ调整后的真实声音",
-    "频谱改对数分箱（复用声学检测FFT工具），低频不再挤在前两柱；加自检AGC与全静音降级",
-    "声学检测/扫频占用麦克风时频谱自动让出；切麦克风走运行时权限申请",
-    "音效页/诊断页/设置页按钮尺寸与排布全面统一36dp",
-    "各卡片标题内嵌圆形ⓘ说明，常驻说明小字全清"
+    "检查更新改多端点自动fallback（官方raw→gh-proxy→fastly.jsdelivr→ghproxy），解决国内移动网络下raw被重置导致另一台手机收不到新版提示的问题",
+    "APK下载同步多端点fallback，签名+SHA256双校验保证各镜像内容一致",
+    "AI助手「知识库」ⓘ内嵌进按钮内、按钮与导入知识等高",
+    "AI诊断工具四按钮一排（生成EQ/诊断日志/声学诊断/应用修复图表），共用一个结果框，常驻小字收进ⓘ说明"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
