@@ -1,9 +1,10 @@
 {
-  "versionCode": 85,
-  "versionName": "0.70.0",
+  "versionCode": 86,
+  "versionName": "0.71.0",
   "publishedAt": "2026-12-05",
   "minVersionCode": 1,
   "changelog": [
+    "新增「检查更新」：设置页关于卡片可读取公开版本清单，按 versionCode 比对是否有新版本",
     "AI 知识库投喂 GitHub 一手资料（调音法 4 条 + 多品牌 DSP 协议 3 条）",
     "清除模型改为回收站，支持恢复 / 重新编辑 / 彻底删除"
   ],
