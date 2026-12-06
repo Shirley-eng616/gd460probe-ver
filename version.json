@@ -1,15 +1,15 @@
 {
-  "versionCode": 120,
-  "versionName": "0.81.4",
+  "versionCode": 121,
+  "versionName": "0.81.5",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.81.4-b120-debug.apk",
-  "apkSha256": "cda4298b88794d2fcf5bdaef2417294876d9153236261f59f4d8c9c0f0289183",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.81.5-b121-debug.apk",
+  "apkSha256": "34b408afa5717f837fdd04d437d47b14cb92d0666c1ef63f0fa5610125c11453",
   "changelog": [
-    "P1 音效生效自检：临时 session 真挂效果器读 hasControl，直接告诉用户音效是否生效",
-    "懂我车巡检全链日志打点：CHAIN_BEGIN/ROUND/STEP/PROPOSAL/END 可断言，错误脱敏",
-    "Agent 新增联网检索：搜 GitHub 公开仓库/README/issue，未适配品牌可查资料（匿名、只读、不写功放）",
-    "底部导航改五键：AI 入口从调音页移入命名 AI，原位置留空位待后续用途"
+    "底部 AI 键升级为真·第五 tab 页：五键五页一一对应、选中态一致，AI 页内嵌主页切页不跳 Activity",
+    "AI 助手 2265 行逻辑抽成控制器，主页与薄壳 Activity 共用一份实现，回传 EQ 走原有安全网",
+    "懂我车入口改为切到 AI 页后触发巡检，对话历史与三库记忆跨切换保留",
+    "回归通过：五键切换/音效自检/联网检索/P0 清空日志与诊断页布局；全链巡检仍受真机 API Key 失效影响"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
