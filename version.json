@@ -1,15 +1,16 @@
 {
-  "versionCode": 123,
-  "versionName": "0.81.7",
+  "versionCode": 124,
+  "versionName": "0.81.8",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.81.7-b123-debug.apk",
-  "apkSha256": "b266cbb22283527b57da40b3f8851cc197e66fc819696f2a5809e95a13224be0",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.81.8-b124-debug.apk",
+  "apkSha256": "4981b29c5020217d4dfaaaad7a8bcd4b0e21f7bfc968c583d48dfac6f6555e14",
   "changelog": [
-    "验证方法：新增 DEBUG-only 自检入口 acousticdiag，自动跑声学检测(粉噪外放+录音3s)→曲线落内存→切 AI 页触发懂我车巡检，验证 propose_eq 链路",
-    "实测结论：小米13U(key 有效)全链跑通——声学检测出有效曲线 rms=9.52、8 个只读工具全部成功、有诊断答复；未提案是未连功放时 AGENT_SYSTEM 红线禁止提交可下发提案的正确行为",
-    "验证判据按现场区分：断连现场判只读工具齐全+答复+无失败；连功放时加 --expect-proposal 强制断言 31 段提案，不放宽阈值也不伪造连接状态",
-    "回归通过：P0 清空日志与诊断页布局、P1 音效自检与联网检索、五键五页切换"
+    "顶栏控件对调：开始上车测试移到原报告位、懂我车移到原设置位，右上角报告/设置入口移除",
+    "调音页原来那一整行（含不可见占位）整行删除，不留空位",
+    "两个入口点击行为不变：开始上车测试打测试ID日志分隔线，懂我车弹一键巡检确认框",
+    "底部导航设置 tab 与面板内打开完整设置仍可用；设置页未失联",
+    "真机验证：小米11U 控件树+截图+点击断言通过，无崩溃；小米13U 本次未连"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
