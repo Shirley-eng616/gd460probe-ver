@@ -1,15 +1,15 @@
 {
-  "versionCode": 119,
-  "versionName": "0.81.3",
+  "versionCode": 120,
+  "versionName": "0.81.4",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.81.3-b119-debug.apk",
-  "apkSha256": "2985a9bb26f885bdda73e9c43d3802be363aa8d7a835e1c5bee1f0f343e46c5c",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.81.4-b120-debug.apk",
+  "apkSha256": "cda4298b88794d2fcf5bdaef2417294876d9153236261f59f4d8c9c0f0289183",
   "changelog": [
-    "P0 验证方法升级：GD460Verify 打点 + verify_p0.py 脚本断言，替代不可靠的截图/dump",
-    "新增 DEBUG-only 自检入口(am start --es gd460_verify)，release 不注入",
-    "修复横屏内容区被压成 67px：header hero 图限高 64dp，内容页 67→259px、三按钮实测 195px",
-    "清空日志 b118 修复真机闭环：before=700 after=21 uiTextLen=21"
+    "P1 音效生效自检：临时 session 真挂效果器读 hasControl，直接告诉用户音效是否生效",
+    "懂我车巡检全链日志打点：CHAIN_BEGIN/ROUND/STEP/PROPOSAL/END 可断言，错误脱敏",
+    "Agent 新增联网检索：搜 GitHub 公开仓库/README/issue，未适配品牌可查资料（匿名、只读、不写功放）",
+    "底部导航改五键：AI 入口从调音页移入命名 AI，原位置留空位待后续用途"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
