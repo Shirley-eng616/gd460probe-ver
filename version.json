@@ -1,14 +1,13 @@
 {
-  "versionCode": 117,
-  "versionName": "0.81.1",
+  "versionCode": 118,
+  "versionName": "0.81.2",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.81.1-b117-debug.apk",
-  "apkSha256": "3d70c9cf1c67c3287b740d20c133461aa4c638411b8ecd6b6ca39a84056be0d4",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.81.2-b118-debug.apk",
+  "apkSha256": "0045e2fbc5a3bb3eb0ab90bc65db579b5856ae080b3dd476e113157a28fc137f",
   "changelog": [
-    "「关于」卡版本号与开发者签名恢复原排版：同在深色文本框内、紧挨在一起，删除框外绿字状态行",
-    "「懂我车」改为先弹一键巡检说明确认框，点「开始巡检」才进 AI 页自动跑；与「AI调音助手」直接进对话页区分开",
-    "检查更新结果继续用弹窗（有新版）与 Toast（已最新/失败）反馈，信息不丢"
+    "修复「清空日志」确定后界面文字没消失：内存 StringBuilder log 未归零，append() 又把旧日志写回界面；本版先 log.setLength(0) 再追加清空标记",
+    "只改清空顺序，日志文件清空逻辑与试音记录/体检报告/备份/WAV 一律不动"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
