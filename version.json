@@ -1,14 +1,14 @@
 {
-  "versionCode": 114,
-  "versionName": "0.80.1",
+  "versionCode": 115,
+  "versionName": "0.80.2",
   "publishedAt": "2026-12-06",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.80.1-b114-debug.apk",
-  "apkSha256": "b7d17291b67b20037bd7fc609314cca0349e88138ebff94d440ad50221f40c26",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.80.2-b115-debug.apk",
+  "apkSha256": "0be5f599ac65254f36500b52bfb01d4291711030fc8328a6601ba77de80fac13",
   "changelog": [
-    "底部导航按钮重排：音效/调音/诊断/设置，图标、切页、选中态同步对齐",
-    "默认仍停调音页，保持打开先看 31 段曲线的习惯；纯 UI 顺序调整",
-    "蓝牙耳机自动套用预设、内置预设等既有功能不变"
+    "修复 P2：DSP 扫描失败后顶栏不再卡在「已断开」，自动回落蓝牙耳机连接态，功放状态仍由常驻行显示",
+    "修复 P3：底部设置页新增「打开完整设置」入口，可直达主题/检查更新/蓝牙自动套用/关于",
+    "底部四 tab 顺序沿用「音效 调音 诊断 设置」，纯 UI 与状态刷新修复，不碰功放写入协议"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
