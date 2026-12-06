@@ -1,15 +1,15 @@
 {
-  "versionCode": 122,
-  "versionName": "0.81.6",
+  "versionCode": 123,
+  "versionName": "0.81.7",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.81.6-b122-debug.apk",
-  "apkSha256": "ff3680689b88ad6e8c4ae0bcdde53cc47afd4a24d2af6b79203791b7f22f9c61",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.81.7-b123-debug.apk",
+  "apkSha256": "b266cbb22283527b57da40b3f8851cc197e66fc819696f2a5809e95a13224be0",
   "changelog": [
-    "AI 页功能整合：三套对话（Agent/多轮微调/顾问）并成一套，删除独立微调卡与顾问卡，能力由 Agent 的提案与工具链覆盖",
-    "结果框合一：生成EQ/诊断日志/声学诊断/微调改为快捷指令，点一下预填专用话术到统一输入框，结果统一回到 Agent 对话区",
-    "懂我车上移为对话卡主 CTA；key/写入策略/现场快照/知识库收进「更多配置」折叠条，记住展开状态",
-    "回归通过：AI 页整合结构/五键五页/P0 清空日志与诊断页布局/P1 音效自检与联网检索；全链巡检仍受真机 API Key 失效影响"
+    "验证方法：新增 DEBUG-only 自检入口 acousticdiag，自动跑声学检测(粉噪外放+录音3s)→曲线落内存→切 AI 页触发懂我车巡检，验证 propose_eq 链路",
+    "实测结论：小米13U(key 有效)全链跑通——声学检测出有效曲线 rms=9.52、8 个只读工具全部成功、有诊断答复；未提案是未连功放时 AGENT_SYSTEM 红线禁止提交可下发提案的正确行为",
+    "验证判据按现场区分：断连现场判只读工具齐全+答复+无失败；连功放时加 --expect-proposal 强制断言 31 段提案，不放宽阈值也不伪造连接状态",
+    "回归通过：P0 清空日志与诊断页布局、P1 音效自检与联网检索、五键五页切换"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
