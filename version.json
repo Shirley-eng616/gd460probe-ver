@@ -1,16 +1,16 @@
 {
-  "versionCode": 155,
-  "versionName": "0.87.0",
+  "versionCode": 156,
+  "versionName": "0.87.1",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.87.0-b155-debug.apk",
-  "apkSha256": "300dd8e25a8c8f9a545db763884922eff77a6ed1dc2d84fa112f1b12bec8e650",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.87.1-b156-debug.apk",
+  "apkSha256": "6b0fc33b196e87523da4e6a1ce32426e89cb9effd0c22be1c0314ac2daaf278b",
   "changelog": [
-    "语音输入改为第三方识别（微信式按住说话）：短按发文字，按住说话、松手自动识别并直接发给 Shirley，无弹窗",
-    "复用现有 DeepSeek key 与其官方 ASR 接口，用户无需新申请凭证；按音频时长计费",
-    "录音仅内存、松手才出机；取消或异常直接丢弃；其它厂商会提示暂不支持",
-    "真机验证端到端闭环：录音→上传→识别→回填→自动发送→Shirley 答复全部跑通，无 FATAL",
-    "背景图与 1.15 放大系数零改动"
+    "对话区改成真正的对话模式：你发的靠右+用户色，Shirley 靠左+助手色，系统消息灰色靠左，说话人加粗",
+    "三主题各自可读：浅色/深色/霓虹都配了对话双色，不改 DSP 协议与发给模型的内容",
+    "添加模型页：首行地址输入框位置换成厂商控件——左边框显示当前厂商+右边88dp选厂商按钮，与 API Key 行同款，点开弹官方Logo网格",
+    "输入/输出档位框从写死假框改成可点单选：弹窗选档位，框文字与下方chip双向同步",
+    "真机验证通过无崩溃：对话左右双色、厂商网格展开、档位框选择与回显全部实测"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
