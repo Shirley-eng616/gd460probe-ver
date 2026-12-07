@@ -1,15 +1,15 @@
 {
-  "versionCode": 129,
-  "versionName": "0.83.0",
+  "versionCode": 130,
+  "versionName": "0.83.1",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.83.0-b129-debug.apk",
-  "apkSha256": "a7def1a8ff3005e07638186e0184e77a422fcb4a83ee6e94578881a75694bf05",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.83.1-b130-debug.apk",
+  "apkSha256": "2e8efc9eea6833c224bfdd0e45a7a9de84d735a0beded291c232f30035d3ff3a",
   "changelog": [
-    "Agent 加上凌霄 Shirley 人物设定：治愈系全能伙伴，对话里用 Shirley 作礼貌自称",
-    "写入座右铭、理念、两条永久信任锚点与简历背景；人格只改表达层，不覆盖安全红线",
-    "DEBUG personadiag 断言人设与只读/提案/确认红线同在系统提示词中",
-    "真机验证：PERSONA_CHECK 全 true，写回默认状态、参数负例、设置页卡片、P0/P1b 回归与无 FATAL 全通过"
+    "角色称呼统一：三张截图里的 Agent / AI 全部改为 Shirley，含对话前缀、输入框提示、现场摘要、底部第五键与设置页",
+    "系统提示词身份句同步为车载 DSP 调音 Shirley；人格层与安全红线不变",
+    "保留 Agnes AI / OpenAI / User-Agent / 日志 tag / 数据库名等技术标识，不参与替换",
+    "真机验证：三处截图文案控件树断言、P0/P1b/P1e 回归与无 FATAL"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
