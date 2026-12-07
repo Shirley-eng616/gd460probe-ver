@@ -1,15 +1,15 @@
 {
-  "versionCode": 161,
-  "versionName": "0.91.0",
+  "versionCode": 163,
+  "versionName": "0.93.0",
   "publishedAt": "2026-12-08",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.91.0-b161-debug.apk",
-  "apkSha256": "fd9a316b96fa5f1af9c5d166bf253efdf799e062f5857de63a80a27dbcd3c62a",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.93.0-b163-debug.apk",
+  "apkSha256": "fbf58610c5258757a3dca4248d2f94404db795d516d5e1bae6f5193fcd7ff8f8",
   "changelog": [
-    "P1 分声道 DSP 协议测量：get_channel_dsp / analyze_channel_balance 两项只读工具，基于功放 6 路真实读回档案",
-    "诚实边界：增益 dB 已验证；延时/分频只报原始值不换算毫秒/赫兹；本协议无相位字段不可测；增益 raw 越界不换算 dB 不参与统计",
-    "真实对话修复：解决工具调用轮 content:null 被当成字符串 null 导致气泡出现 nullnull... 的污染",
-    "真机验证：CHDSP_CHECK / CHANNEL_TOOLS_CHECK 全绿；真实对话确认 0/6 路未读到时如实提示不编造，null 污染消失"
+    "P2 视觉输入：AI 页选图发给模型，官方 Vision 格式；合成图+假Key自检与真实Key+真实图片端到端均跑通（Shirley 准确描述截图内容）",
+    "四个高级开关全改成真开关：工具调用=不调工具；图片输入=勾选才能选图且按模型支持度提示；思考模式=按DeepSeek/通义/阶跃/Kimi官方规则注入推理参数；自定义协议=强制纯OpenAI格式",
+    "获取模型时自动标注每个模型能否看图（✅官方确认/❓未确认），基于模型名特征与已核实规则，不冒充专业判断",
+    "修复 content:null 被当字符串 null 导致气泡 nullnull... 的污染；P1 分声道DSP只读工具仍在"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
