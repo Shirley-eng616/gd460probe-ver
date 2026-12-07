@@ -1,17 +1,16 @@
 {
-  "versionCode": 150,
-  "versionName": "0.86.16",
+  "versionCode": 151,
+  "versionName": "0.86.17",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.86.16-b150-debug.apk",
-  "apkSha256": "89b2f189625817245943364e724e426c7940f8017f920c3f812383f4b5b397ec",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.86.17-b151-debug.apk",
+  "apkSha256": "5d04a7eebace3f5e8463b947563c440516a2724adf46f3e8cbb092949f8946d2",
   "changelog": [
-    "发布豆包 b137-b149：标题等改实时文字、背景上下位置进度条、四档背景重做、卡片透明跳过底栏",
-    "修复标题截断：完整显示「车载 DSP 调音台」",
-    "修复车变形：背景改等比缩放，车不再纵向拉长",
-    "修复 onResume 换样式重建竞态：recreate 后补 return",
-    "修复 AI 聊天框不能上下拉：聊天区触摸时禁止父级 ScrollView 拦截",
-    "回归 P0/P1b/P1e 与专项全 PASS，无 FATAL；AI 聊天框长内容滚动待真机再目视"
+    "软键盘回车=发送；「发送给 Shirley」长按拉起系统语音识别，结果回填输入框由用户确认再发",
+    "聊天框滚动拦截 DOWN/UP 成对释放，修整页此后滚不动的隐患",
+    "顶部文字按背景真实底色自适应变色，切背景/拖位置都实时重算深字白字，车仍在顶部",
+    "底部导航「AI」改纯文字「AI助手」，去掉小图标",
+    "回归 P0/P1b/P1e + b135 专项全 PASS，无 FATAL；语音识别回填链路待带识别器设备验证"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
