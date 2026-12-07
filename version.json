@@ -1,16 +1,17 @@
 {
-  "versionCode": 126,
-  "versionName": "0.81.10",
+  "versionCode": 127,
+  "versionName": "0.81.11",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.81.10-b126-debug.apk",
-  "apkSha256": "3cfd8fe663ee3a128f69021722fd3278dfb725a350e25a58f1b38648578993a7",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.81.11-b127-debug.apk",
+  "apkSha256": "548ffa01742ec5539087b482833c909f7bf722f9f9c0f8389677de32bc1be334",
   "changelog": [
-    "顶栏四键定稿：扫描连接 DSP / 停止 / 上车测试 / 懂我车，右上角报告/设置已移除",
-    "按钮文案精简：开始上车测试→上车测试；字号回提 11sp→12sp",
-    "四键整齐划一：外框等高 147px、间距 28px；图标统一 18dp、文字同基线；懂我车改实心背景+白字",
-    "调音页原按钮行整行删除，不留空位；底部设置 tab 与打开完整设置仍可用",
-    "真机验证：小米11U 控件树几何断言 + 截图目视 + 点击弹窗断言通过，无崩溃；小米13U 本次未连"
+    "读侧兼容规则包落地：GD460 只是第一个内置样本，App 不再把 GD460 当默认协议",
+    "新增规则模型、严格校验、本机规则存储、规则目录、通用切帧与 EQ 解码",
+    "扫描命中与 GATT 探测改按规则包；未匹配设备只做通用只读枚举，不套用 GD460",
+    "Agent 新增只读规则状态查询与只读规则草稿工具；读通不解锁写入",
+    "设置页新增规则包管理：列表、启用/停用、导入 JSON、删除用户规则、复制内置样例",
+    "真机验证：规则校验、写帧负例拒绝、GD460 帧回放、31/31 段增益一致、未知设备不回落均通过"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
