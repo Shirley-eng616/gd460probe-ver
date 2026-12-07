@@ -1,15 +1,15 @@
 {
-  "versionCode": 135,
-  "versionName": "0.86.1",
+  "versionCode": 136,
+  "versionName": "0.86.2",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.86.1-b135-debug.apk",
-  "apkSha256": "c270188c5a6593581a7667ff7a03c59cf7515640bf8f0142e202efffa66041fa",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.86.2-b136-debug.apk",
+  "apkSha256": "f24bbaf72bbb57b4256bf96612479cc1b250e046a058b1d9177966b61b3b62a4",
   "changelog": [
-    "顶部四按钮（扫描连接DSP/停止/上车测试/懂我车）恢复回 header 原位，仅移动位置，ID/文案/点击不变",
-    "真机验证：扫描按钮 Y 从 877 回到 688，四键同排；verify_b135 15/15 PASS，P0/P1b/P1e 回归 ALL PASS",
-    "b134 的整屏车景背景、全页卡片透明化、透明度进度条、背景与主题独立全部保留",
-    "未改 Agent 工具链、提案闸门、写回确认码与硬件只读红线"
+    "去掉首页右下角紫青渐变柱条商标（背景位图修补，四档背景全部去除，无可见色块）",
+    "顶栏车图标与标语按老板确认保留，顶部四按钮仍在 header 原位",
+    "真机验证：右下角柱条消失、背景自然；P0/P1b/P1e 回归 ALL PASS，无 FATAL",
+    "未改 Agent 工具链、提案闸门、写回确认码、硬件只读红线"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
