@@ -1,15 +1,15 @@
 {
-  "versionCode": 153,
-  "versionName": "0.86.19",
+  "versionCode": 154,
+  "versionName": "0.86.20",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.86.19-b153-debug.apk",
-  "apkSha256": "370aeedf4607c4c2f5ff65476f5663d5d0a2ac5af9ad70e405e970ddc2800214",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.86.20-b154-debug.apk",
+  "apkSha256": "453d1e5cf911cf1dcb4c07867ec2a292f4efa97c60194717445b7696385e9f8c",
   "changelog": [
-    "顶部文字与版本号随背景自适应：版本号胶囊、蓝牙/DSP 状态行此前写死浅蓝，浅色背景上看不清、换背景也不变色",
-    "三处统一纳入变色：亮底深字、暗底浅字；标题/副标题/标语原有变色保持不变",
-    "背景图、1.15 等比放大系数、车位置完全不动（老板确认保留现状）",
-    "小米11 双背景验证：A 浅色 lum=233→全深色、C 深色 lum=83→全浅色，双向自适应通过，无 FATAL"
+    "修复 AI 助手页卡片透明度不生效：内嵌布局根节点写死不透明 gdPage 底色挡住车景，卡片再透明也透不出来",
+    "根节点背景改透明，与其它页一致；CardTransparency 逻辑未改，独立兼容 Activity 不受影响",
+    "真机验证：40% vs 100% 卡片像素差从 7 级提升到 143 级，与首页效果一致，无 FATAL",
+    "背景图与 1.15 放大系数零改动"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
