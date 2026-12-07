@@ -1,19 +1,15 @@
 {
-  "versionCode": 131,
-  "versionName": "0.84.0",
+  "versionCode": 132,
+  "versionName": "0.84.1",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.84.0-b131-debug.apk",
-  "apkSha256": "1c8f81b6f37fac3ab987ac9d798cca8676c0f8905fba5e71f743f16fa5b31688",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.84.1-b132-debug.apk",
+  "apkSha256": "32a395a6ca4d1badd764b53cebf3e16f5aa3150ba09dfdbe11858ab4caba1383",
   "changelog": [
-    "A1 轻量规划器：一键巡检 9 步升级为步骤状态机，支持失败标记与换路提示，get_plan_status 可查进度",
-    "A2 工具失败反思：连续 2 轮无有效数据注入一次性换路指令，工具输出按预算去重截断",
-    "A3 分层上下文：固定规则/长期摘要/每轮现场快照/压缩历史/受保护待确认状态，密钥进上下文前脱敏",
-    "A4 记忆回写：新增 memory_notes 表与 remember_conclusion 工具，只记用户已确认结论",
-    "A5 主动触发与质量指标：连上功放只提示不自动跑，本机匿名计数任务成功率/工具命中率/提案采纳率",
-    "B1 脱敏报告：复制报告前自动剔除 BLE MAC/设备标识/手机号/车名，保留技术正文",
-    "B2 插件注册表：声明式 JSON 插件 schema + 内置原语白名单 + 写/网/密钥字段黑名单，不加载外部 dex",
-    "真机验证：agentdiag 七项全 ok，P0/P1b/P1e 回归 ALL PASS，无 FATAL"
+    "设置页读侧规则包与远端写回两卡的操作按钮各改为一排二等分，省纵向控件高度",
+    "底部第五键文案回退为 AI，第五页内标题改为 Shirley AI助手",
+    "Shirley 页发送/清空/一键巡检三按钮一排三等分，巡检按钮文案精简为「一键巡检」",
+    "真机验证：15 项横排与文案断言 ALL PASS，P0/P1b/P1e 回归 ALL PASS，无 FATAL"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
