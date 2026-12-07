@@ -1,16 +1,15 @@
 {
-  "versionCode": 152,
-  "versionName": "0.86.18",
+  "versionCode": 153,
+  "versionName": "0.86.19",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.86.18-b152-debug.apk",
-  "apkSha256": "15f1a852ffa64c13bdd94b929cf1461405869f70cea688f7fdc93124b66c6231",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.86.19-b153-debug.apk",
+  "apkSha256": "370aeedf4607c4c2f5ff65476f5663d5d0a2ac5af9ad70e405e970ddc2800214",
   "changelog": [
-    "给 Shirley 加界面设置权限：get_ui_settings 只读查询 + set_ui_setting 改主题/背景/位置/透明度/导航/频谱",
-    "设置工具只写外观偏好，不碰功放/写回/密钥；参数严格校验，DEBUG agentdiag 断言工具注册与安全红线",
-    "换主题/背景重建后停留当前页，不把用户从 AI 对话页弹回首页；位置/透明度走轻量刷新",
-    "DEBUG 实跑自检 UI_TOOLS_RUN ok=true（写入读回还原无残留）；P0/P1b/P1e+b135 专项全 PASS 无 FATAL",
-    "待验证：带模型 key 联网下，一句话让 Shirley 自主调用设置工具的端到端链路"
+    "顶部文字与版本号随背景自适应：版本号胶囊、蓝牙/DSP 状态行此前写死浅蓝，浅色背景上看不清、换背景也不变色",
+    "三处统一纳入变色：亮底深字、暗底浅字；标题/副标题/标语原有变色保持不变",
+    "背景图、1.15 等比放大系数、车位置完全不动（老板确认保留现状）",
+    "小米11 双背景验证：A 浅色 lum=233→全深色、C 深色 lum=83→全浅色，双向自适应通过，无 FATAL"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
