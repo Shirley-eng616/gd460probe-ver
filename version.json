@@ -1,15 +1,15 @@
 {
-  "versionCode": 132,
-  "versionName": "0.84.1",
+  "versionCode": 133,
+  "versionName": "0.85.0",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.84.1-b132-debug.apk",
-  "apkSha256": "32a395a6ca4d1badd764b53cebf3e16f5aa3150ba09dfdbe11858ab4caba1383",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.85.0-b133-debug.apk",
+  "apkSha256": "d988026ecda71f66393112d07030c2095d8b6b3ba1362743aaaeaa45f135c016",
   "changelog": [
-    "设置页读侧规则包与远端写回两卡的操作按钮各改为一排二等分，省纵向控件高度",
-    "底部第五键文案回退为 AI，第五页内标题改为 Shirley AI助手",
-    "Shirley 页发送/清空/一键巡检三按钮一排三等分，巡检按钮文案精简为「一键巡检」",
-    "真机验证：15 项横排与文案断言 ALL PASS，P0/P1b/P1e 回归 ALL PASS，无 FATAL"
+    "首页车景背景可切换：设置页「界面主题」下方新增「首页背景」A/B/C/D 四按钮，对应浅色明亮/深色沉稳/深色霓虹(默认)/渐变车景",
+    "背景与界面主题完全独立：两套偏好分开存储，换背景不改配色、换主题不改背景",
+    "首页整页铺车景背景，顶部车景横条换图但标题/宗旨/英文/版本号文字一字不改、位置分毫不差",
+    "真机验证：b133 脚本 12/12 PASS，四档切换与主题独立生效，P0/P1b/P1e 回归 ALL PASS，无 FATAL"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
