@@ -1,15 +1,16 @@
 {
-  "versionCode": 133,
-  "versionName": "0.85.0",
+  "versionCode": 134,
+  "versionName": "0.86.0",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.85.0-b133-debug.apk",
-  "apkSha256": "d988026ecda71f66393112d07030c2095d8b6b3ba1362743aaaeaa45f135c016",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.86.0-b134-debug.apk",
+  "apkSha256": "40215f9b13df7eedd70279acbbbd94949ef1f89c9dd0d59f0ac9ddee9de42413",
   "changelog": [
-    "首页车景背景可切换：设置页「界面主题」下方新增「首页背景」A/B/C/D 四按钮，对应浅色明亮/深色沉稳/深色霓虹(默认)/渐变车景",
-    "背景与界面主题完全独立：两套偏好分开存储，换背景不改配色、换主题不改背景",
-    "首页整页铺车景背景，顶部车景横条换图但标题/宗旨/英文/版本号文字一字不改、位置分毫不差",
-    "真机验证：b133 脚本 12/12 PASS，四档切换与主题独立生效，P0/P1b/P1e 回归 ALL PASS，无 FATAL"
+    "重做首页整屏车景背景，删除旧横幅位图（黑块根因），顶部文字像素级分层叠回、内容与位置一字不改",
+    "车放在顶部文字区下方、等比缩放不变形，A/B/C/D 四档文字全清晰、无黑块",
+    "新增全页卡片透明化：所有页面卡片按透明度偏好变透明，设置页加「卡片透明度」进度条",
+    "顶部四按钮整排移到均衡器上方；背景与界面主题仍完全独立",
+    "真机验证：b134 脚本 15/15 PASS，四档目视文字清晰，P0/P1b/P1e 回归 ALL PASS，无 FATAL"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
