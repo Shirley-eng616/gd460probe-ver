@@ -1,17 +1,17 @@
 {
-  "versionCode": 127,
-  "versionName": "0.81.11",
+  "versionCode": 128,
+  "versionName": "0.82.0",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.81.11-b127-debug.apk",
-  "apkSha256": "548ffa01742ec5539087b482833c909f7bf722f9f9c0f8389677de32bc1be334",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.82.0-b128-debug.apk",
+  "apkSha256": "310059a05107abef65968454e0066d58b013108f10200385528e9793ba4cf8d4",
   "changelog": [
-    "读侧兼容规则包落地：GD460 只是第一个内置样本，App 不再把 GD460 当默认协议",
-    "新增规则模型、严格校验、本机规则存储、规则目录、通用切帧与 EQ 解码",
-    "扫描命中与 GATT 探测改按规则包；未匹配设备只做通用只读枚举，不套用 GD460",
-    "Agent 新增只读规则状态查询与只读规则草稿工具；读通不解锁写入",
-    "设置页新增规则包管理：列表、启用/停用、导入 JSON、删除用户规则、复制内置样例",
-    "真机验证：规则校验、写帧负例拒绝、GD460 帧回放、31/31 段增益一致、未知设备不回落均通过"
+    "Agent 新增远端写回：GitHub Issue/PR 与飞书群机器人文本消息",
+    "每次写回先产出一次性确认码，用户回复后才真正发送，5 分钟有效且不可复用",
+    "GitHub 细粒度 token / 飞书 webhook / 签名密钥加密存本机，界面打码，不进云备份与日志",
+    "设置页新增远端写回配置卡片，写回开关默认关，支持一键清除配置",
+    "按官方文档核实端点并本机实测；App 不保存飞书 App Secret，不支持多维表写回",
+    "真机验证：写回默认状态、参数负例、设置页卡片、P0/P1b 回归与无 FATAL 全通过"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
