@@ -1,14 +1,15 @@
 {
-  "versionCode": 154,
-  "versionName": "0.86.20",
+  "versionCode": 155,
+  "versionName": "0.87.0",
   "publishedAt": "2026-12-07",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.86.20-b154-debug.apk",
-  "apkSha256": "453d1e5cf911cf1dcb4c07867ec2a292f4efa97c60194717445b7696385e9f8c",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.87.0-b155-debug.apk",
+  "apkSha256": "300dd8e25a8c8f9a545db763884922eff77a6ed1dc2d84fa112f1b12bec8e650",
   "changelog": [
-    "修复 AI 助手页卡片透明度不生效：内嵌布局根节点写死不透明 gdPage 底色挡住车景，卡片再透明也透不出来",
-    "根节点背景改透明，与其它页一致；CardTransparency 逻辑未改，独立兼容 Activity 不受影响",
-    "真机验证：40% vs 100% 卡片像素差从 7 级提升到 143 级，与首页效果一致，无 FATAL",
+    "语音输入改为第三方识别（微信式按住说话）：短按发文字，按住说话、松手自动识别并直接发给 Shirley，无弹窗",
+    "复用现有 DeepSeek key 与其官方 ASR 接口，用户无需新申请凭证；按音频时长计费",
+    "录音仅内存、松手才出机；取消或异常直接丢弃；其它厂商会提示暂不支持",
+    "真机验证端到端闭环：录音→上传→识别→回填→自动发送→Shirley 答复全部跑通，无 FATAL",
     "背景图与 1.15 放大系数零改动"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
