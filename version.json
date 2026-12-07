@@ -1,14 +1,14 @@
 {
-  "versionCode": 159,
-  "versionName": "0.89.0",
+  "versionCode": 160,
+  "versionName": "0.90.0",
   "publishedAt": "2026-12-08",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.89.0-b159-debug.apk",
-  "apkSha256": "c4b849668aa520cf4d421bd33a3f926d72d2b03618c1791f10273ef62703eca8",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.90.0-b160-debug.apk",
+  "apkSha256": "b5a981fc17b432eb74c19782d3fef26aff67773ecf5d8729910475332c77d6c8",
   "changelog": [
-    "Agnes AI 地址改为官方中国站 api.agnes-ai.cn/v1（旧国际域已实测不可达）",
-    "添加模型页恢复可见、可编辑的接口地址输入框：选厂商自动填地址，也支持手动修改",
-    "真机验证：选 Agnes 自动填入新地址；测试连接返回 HTTP 401（假 Key，证明端点可达），无崩溃"
+    "新增阶跃星辰 StepFun：官方 api.stepfun.com/v1 + 模型 step-3.7-flash（官方文档核验 + 假 Key 401 实测端点可达）",
+    "新增百度千帆：官方 V2 兼容接口 qianfan.baidubce.com/v2 + 当前模型 ernie-5.5-flash-preview（不用已下线的 V1 旧示例模型）",
+    "真机验证：选厂商后地址框自动填入正确地址与模型名；测试连接假 Key 返回 HTTP 401，无崩溃，用户原有配置未改动"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
