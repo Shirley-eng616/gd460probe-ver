@@ -1,16 +1,14 @@
 {
-  "versionCode": 158,
-  "versionName": "0.88.0",
+  "versionCode": 159,
+  "versionName": "0.89.0",
   "publishedAt": "2026-12-08",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.88.0-b158-debug.apk",
-  "apkSha256": "d2b67988fdc13f640228fba1db07e6e8d679ef99f31d94168ba78e7a2793a03a",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.89.0-b159-debug.apk",
+  "apkSha256": "c4b849668aa520cf4d421bd33a3f926d72d2b03618c1791f10273ef62703eca8",
   "changelog": [
-    "流式打字机输出：Shirley 的答复逐段显示，不再整段突然出现",
-    "新增会话管理：历史会话列表、切换、重命名、删除、新建，全部只存本机",
-    "新增记忆管理：查看已确认结论，支持编辑和删除",
-    "一键巡检等自动化场景仍保持原行为，工具调用参数不会显示在对话区",
-    "真机验证：SSE 单次答复 118 段增量，会话与记忆弹窗均可用，无崩溃"
+    "Agnes AI 地址改为官方中国站 api.agnes-ai.cn/v1（旧国际域已实测不可达）",
+    "添加模型页恢复可见、可编辑的接口地址输入框：选厂商自动填地址，也支持手动修改",
+    "真机验证：选 Agnes 自动填入新地址；测试连接返回 HTTP 401（假 Key，证明端点可达），无崩溃"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
