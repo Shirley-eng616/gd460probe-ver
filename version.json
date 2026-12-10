@@ -1,16 +1,17 @@
 {
-  "versionCode": 166,
-  "versionName": "0.96.0",
-  "publishedAt": "2026-12-08",
+  "versionCode": 168,
+  "versionName": "0.98.0",
+  "publishedAt": "2026-12-10",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.96.0-b166-debug.apk",
-  "apkSha256": "9c4c08bebe6aebe8e1f17c75f692eab50a26f3a42de1da9261b9774fa909e987",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.98.0-b168-debug.apk",
+  "apkSha256": "683817b32e698b8812796eec42926f4fbddf97eb77bb892041637e8d5fdeba65",
   "changelog": [
-    "日志功能维护：新增结构化事件日志——DSP扫描/连接/读档/写入、Agent决策与工具调用、主题切换等事件同时打进logcat(统一tag=GD460Event)+独立文件，车测后连电脑拉日志即可看到完整业务时间线",
-    "一键导出日志：调音页「运行日志」区新增「导出日志」按钮，当天运行日志+事件日志合并、脱敏后经系统分享发出，不连电脑也能发给开发者",
-    "日志结构化分类：按DSP/CONN/WRITE/AI/THEME/SYS六类打标签，高频帧自动过滤不刷屏；密钥/MAC全部脱敏兜底",
-    "修复 visionAllDiag 返回200时计数漏项的打点瑕疵，补齐ok200/total统计口径",
-    "DSP协议/工具链/提案闸门/写回确认码/硬件只读红线/背景图零改动"
+    "八套界面主题定稿：A 浅色卡片（默认）/ B 深色分层 / C 深色霓虹 / D 跟随系统，A/B/C 保持原样一字未改",
+    "新增 E 曜石舱（冷灰金属+琥珀）、F 流光（深蓝紫+青）、G 座舱暖光（暖棕+橙）、H 极简黑白（纯黑+亮黄）四套配色",
+    "主题色收敛到单一调色板 ThemePalette：设置页、悬浮球、底部导航的强调色/分隔线/玻璃底全部跟随主题，不再出现“改了样式但有控件漏色”",
+    "设置页主题选择器改为两行四列（一行放不下八套）",
+    "修一处对比度缺陷：亮色强调（黄/橙/青）上选中按钮原为白字看不清，改为自动转深字；A/B/C 强制保持原纯白",
+    "DSP协议/BLE/EQ/预设/Agent工具链/提案闸门/背景图与缩放全部零改动，本版纯外观"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
