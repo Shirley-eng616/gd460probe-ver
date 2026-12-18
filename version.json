@@ -1,17 +1,15 @@
 {
-  "versionCode": 168,
-  "versionName": "0.98.0",
-  "publishedAt": "2026-12-10",
+  "versionCode": 170,
+  "versionName": "0.100.0",
+  "publishedAt": "2026-12-19",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.98.0-b168-debug.apk",
-  "apkSha256": "683817b32e698b8812796eec42926f4fbddf97eb77bb892041637e8d5fdeba65",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.100.0-b170-debug.apk",
+  "apkSha256": "8c2b66a27b42c5169c8056f2dd254a9c4b069ff2868269b79a00ada433425e70",
   "changelog": [
-    "八套界面主题定稿：A 浅色卡片（默认）/ B 深色分层 / C 深色霓虹 / D 跟随系统，A/B/C 保持原样一字未改",
-    "新增 E 曜石舱（冷灰金属+琥珀）、F 流光（深蓝紫+青）、G 座舱暖光（暖棕+橙）、H 极简黑白（纯黑+亮黄）四套配色",
-    "主题色收敛到单一调色板 ThemePalette：设置页、悬浮球、底部导航的强调色/分隔线/玻璃底全部跟随主题，不再出现“改了样式但有控件漏色”",
-    "设置页主题选择器改为两行四列（一行放不下八套）",
-    "修一处对比度缺陷：亮色强调（黄/橙/青）上选中按钮原为白字看不清，改为自动转深字；A/B/C 强制保持原纯白",
-    "DSP协议/BLE/EQ/预设/Agent工具链/提案闸门/背景图与缩放全部零改动，本版纯外观"
+    "服务器持久化：知识库/记忆/提案快照 + 结构化事件日志可备份到家里 sy-ota 服务器（默认关，显式开启才上传）",
+    "独立命名空间 kb/gd460、log/gd460，与 Sy 星辰物理隔离，严禁互推 version.json",
+    "OTA 检查更新新增家里服务器镜像端点（公网 https + 内网 http），GitHub 三个端点全断时仍可从服务器查更新并下载",
+    "DSP协议/BLE/6路EQ/预设/Agent/0x96 暂缓全部零改动，车上核心功能不依赖网络"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
