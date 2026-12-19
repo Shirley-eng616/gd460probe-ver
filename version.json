@@ -1,21 +1,19 @@
 {
-  "versionCode": 174,
-  "versionName": "0.104.0",
+  "versionCode": 175,
+  "versionName": "0.105.0",
   "publishedAt": "2026-12-20",
   "minVersionCode": 1,
-  "apkPath": "GD460Probe-v0.104.0-b174-debug.apk",
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.104.0-b174-debug.apk",
-  "apkSha256": "719CC87D388E83375982CD19BCE603FCDFC37A21F21779457A9FE0C2F332079F",
-  "apkSize": 5640856,
+  "apkPath": "GD460Probe-v0.105.0-b175-debug.apk",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.105.0-b175-debug.apk",
+  "apkSha256": "C5593F34D1C8DE0086A2E9779FEA1AD0F398FAC412AB5673B219A325A20A0728",
+  "apkSize": 5642904,
   "changelog": [
-    "修「日志传不上去」：旧版点『立即回传日志』必须先打开自动备份开关，开关关着点了毫无反应。现在手动点＝立即按你的意思传一次，不看开关，并把本地积压分批传完",
-    "修「一条日志卡死整个队列」：以前只要批里有一条像密钥（含 token / key= 字样），整批被拒且不出队，之后所有日志永久传不上去。现在逐条剔除命中项、其余照传，只有整批全命中才丢弃并记一条警告",
-    "连完功放自动补传：探测收尾时自动触发一次回传（开关开着才发，关着不影响），装好连一次功放，日志自己就到服务器",
-    "日志新增 ERROR 分类：异常/失败/拒绝/超时不再混在 SYS 里（如频谱抓取异常以前几乎查不到），并优先显示在分类统计第一项",
-    "事件日志单条不再被砍到 500 字：放宽到 2000 字，0x88 型号回包 hex、AI 长回答能完整留下",
-    "导出升级：一键导出＝最近 3 天事件日志（旧版只有当天，跨天车测直接丢一半），并在文件头加『分类统计』，一眼看出哪类事件/异常最多",
-    "状态栏可查队列：刷新状态会显示当前积压条数与自动开关状态，不再只有成功/失败一句话",
-    "本版只动日志与回传，不碰任何调音判定：曲线铺图、下发、预设、恢复逻辑与 b173 完全一致；0x96 音效槽仍永久暂缓"
+    "修「频谱·播放抓取」从上线起就一直失败的问题：Android 14+ 要求取屏幕投射授权时，mediaProjection 类型前台服务必须已经在运行；旧代码是先申请服务、下一行立刻取投影，服务还没起来，必然抛 SecurityException",
+    "改法：把 getMediaProjection 搬进前台服务内部——onCreate 先 startForeground，onStartCommand 里才取投影，取到后回调界面再启动抓取；并按 Android 14 要求补上 MediaProjection.registerCallback",
+    "主界面频谱「音源·播放抓取」和蓝牙音频实验室「③ 播放抓取」共用这一条链路，两处一起修好",
+    "不再假装成功：取授权失败会明确提示原因（取投射授权失败：…）并把音源退回系统混音，不再只在日志里留一行、界面看起来像没事",
+    "留痕更清楚：成功写 PROJECTION_READY，失败写 [ERROR] PROJECTION_FAIL，系统回收授权写 PROJECTION_STOP，都能随日志回传",
+    "本版只动播放抓取这一条链路：调音、写入、曲线、预设、日志回传逻辑与 b174 完全一致；0x96 音效槽仍永久暂缓"
   ],
   "note": "GD460Pro 独立版本清单，镜像自公开仓库 gd460probe-ver；本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
