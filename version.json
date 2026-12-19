@@ -1,15 +1,18 @@
 {
-  "versionCode": 170,
-  "versionName": "0.100.0",
+  "versionCode": 172,
+  "versionName": "0.102.0",
   "publishedAt": "2026-12-19",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.100.0-b170-debug.apk",
-  "apkSha256": "8c2b66a27b42c5169c8056f2dd254a9c4b069ff2868269b79a00ada433425e70",
+  "apkPath": "GD460Probe-v0.102.0-b172-debug.apk",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.102.0-b172-debug.apk",
+  "apkSha256": "f4027b131b04759204f52368e511c701265ac36616a33d264d9eee2172145d66",
+  "apkSize": 5638880,
   "changelog": [
-    "服务器持久化：知识库/记忆/提案快照 + 结构化事件日志可备份到家里 sy-ota 服务器（默认关，显式开启才上传）",
-    "独立命名空间 kb/gd460、log/gd460，与 Sy 星辰物理隔离，严禁互推 version.json",
-    "OTA 检查更新新增家里服务器镜像端点（公网 https + 内网 http），GitHub 三个端点全断时仍可从服务器查更新并下载",
-    "DSP协议/BLE/6路EQ/预设/Agent/0x96 暂缓全部零改动，车上核心功能不依赖网络"
+    "三通道检查更新：内网 192.168.1.249 → Tailscale 100.125.225.68 → 公网 ota.syota.top 依次尝试，各通道独立超时（0.8s / 1.5s / 5s），不在家时前两跳快速跳过",
+    "清单新增 apkPath 相对路径：从哪个通道拿到清单，就从同一通道下载 APK；一份清单同时服务内网 / Tailscale / 公网三个网络",
+    "下载三通道互备：某条通道下不动会自动换另外两条（同路径换 host）；家里内网 http 也可下载，仅放行两个内网 IP",
+    "检查更新弹窗与日志显示「更新来源 + 耗时」，一眼看出这次是内网命中还是绕了公网",
+    "服务器清单直接发布即可生效：不再出现 GitHub 版本仓优先、服务器新版本看不见的问题"
   ],
   "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
