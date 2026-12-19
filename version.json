@@ -1,18 +1,17 @@
 {
-  "versionCode": 172,
-  "versionName": "0.102.0",
-  "publishedAt": "2026-12-19",
+  "versionCode": 173,
+  "versionName": "0.103.0",
+  "publishedAt": "2026-12-20",
   "minVersionCode": 1,
-  "apkPath": "GD460Probe-v0.102.0-b172-debug.apk",
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.102.0-b172-debug.apk",
-  "apkSha256": "f4027b131b04759204f52368e511c701265ac36616a33d264d9eee2172145d66",
-  "apkSize": 5638880,
+  "apkPath": "GD460Probe-v0.103.0-b173-debug.apk",
+  "apkUrl": "https://ota.syota.top/ota/gd460/GD460Probe-v0.103.0-b173-debug.apk",
+  "apkSha256": "E06DA7B32C874A07EEE5FD017718FD6919C33DDF169B413A63D409A443A1A31A",
+  "apkSize": 5638840,
   "changelog": [
-    "三通道检查更新：内网 192.168.1.249 → Tailscale 100.125.225.68 → 公网 ota.syota.top 依次尝试，各通道独立超时（0.8s / 1.5s / 5s），不在家时前两跳快速跳过",
-    "清单新增 apkPath 相对路径：从哪个通道拿到清单，就从同一通道下载 APK；一份清单同时服务内网 / Tailscale / 公网三个网络",
-    "下载三通道互备：某条通道下不动会自动换另外两条（同路径换 host）；家里内网 http 也可下载，仅放行两个内网 IP",
-    "检查更新弹窗与日志显示「更新来源 + 耗时」，一眼看出这次是内网命中还是绕了公网",
-    "服务器清单直接发布即可生效：不再出现 GitHub 版本仓优先、服务器新版本看不见的问题"
+    "新增「型号自述」留证：连上功放后把 0x88 回包原样记进事件日志（MODEL_FRAME 全量 hex），为将来适配非 31 段功放积累真实数据",
+    "新增「档案长度异常」提示：读到不是 296 字节的 EQ 档案时不再静默丢弃，日志直接写「读到 N 字节 / 推测 N 段」并标 PROFILE_LEN_UNEXPECTED",
+    "本版只加观测与留证，不改任何判定：曲线铺图、下发、预设、恢复逻辑与 b172 完全一致",
+    "0x96 音效槽仍永久暂缓；不改车机 DSP 协议、不自动写功放"
   ],
-  "note": "本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
+  "note": "GD460Pro 独立版本清单，镜像自公开仓库 gd460probe-ver；本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
