@@ -1,21 +1,11 @@
 {
-  "versionCode": 180,
-  "versionName": "0.106.1",
-  "publishedAt": "2026-12-20",
-  "minVersionCode": 1,
-  "apkPath": "GD460Probe-v0.106.1-b180-debug.apk",
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.106.1-b180-debug.apk",
-  "apkSha256": "10B21872907DE21277A249AA44F5F98D4B8C3A386CC8795453AF8FBA3A8095CD",
-  "apkSize": 5646920,
-  "changelog": [
-    "重新设计并重写均衡器图表（EqChartView 整类替换）：绘图区改为按画布四边留白现算，0dB 中线、±10/±20 刻度、频率标签各自归位，不再出现「曲线贴到框顶、满幅被裁掉」的移位",
-    "左侧新增 dB 刻度轴（+20/+10/0/-10/-20），上下各留 14dp/24dp 呼吸区，任何屏幕密度下都不会把增益画到框外",
-    "每段增益柱改为圆角柱 + 节点高亮；选中段有竖直高亮列和数值气泡（如「500 +10.0dB」），不用低头看底部文字也能知道调到多少",
-    "频率标签 1000Hz 以上折成 2k / 6.3k / 20k 写法，31 段标签不再互相挤",
-    "触摸行为收敛：按下只选中不改值（之前一点就回调，会把预设高亮清掉并把曲线同步进手机试听/全局 EQ，属于误改），拖动才按 0.5dB 步进改值",
-    "图表自检落日志：[EQ] 画布 1216x700 density=3.5 段数=31，方便以后核对几何是否又跑偏",
-    "15 段 / 10 段设备的自适应重排逻辑保留，未识别设备仍按 31 段显示；0x96 音效槽仍永久暂缓",
-    "真机验证（M2102K1C / Android 14 / 蓝牙音箱 S3）：平坦曲线正好压在 0dB 中线上，拖第 15 段到 +10dB 柱、节点、气泡、底部文案四处数值一致，拖回 0 正常"
-  ],
-  "note": "GD460Pro 独立版本清单，镜像自公开仓库 gd460probe-ver；本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
+  "versionCode": 181,
+  "versionName": "0.106.2",
+  "apkSize": 5646888,
+  "sha256": "09D05C0587D4A872A34703AD722D3AEAEAF87AF39839BA980F6F2B45873F8E83",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.106.2-b181-debug.apk",
+  "forceUpdate": false,
+  "changelog": "1) 调音页 ± 微调按钮由 48x55.7dp 缩到 44x36dp，选中频段行不再把均衡器卡片顶出屏幕；2) 均衡器图表高度 200dp 收到 180dp，卡片整体一屏放下；3) 曲线绘图与刻度沿用 b180 重写版（±20dB 刻度轴、0dB 中线、数值气泡、频率标签折叠）。",
+  "releaseNote": "b181 只调布局尺寸，不动 DSP 协议与曲线算法",
+  "publishedAt": "2026-12-20"
 }
