@@ -3,9 +3,10 @@
   "versionName": "0.106.2",
   "apkSize": 5646888,
   "sha256": "09D05C0587D4A872A34703AD722D3AEAEAF87AF39839BA980F6F2B45873F8E83",
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.106.2-b181-debug.apk",
+  "apkSha256": "09D05C0587D4A872A34703AD722D3AEAEAF87AF39839BA980F6F2B45873F8E83",
   "forceUpdate": false,
-  "changelog": "1) 调音页 ± 微调按钮由 48x55.7dp 缩到 44x36dp，选中频段行不再把均衡器卡片顶出屏幕；2) 均衡器图表高度 200dp 收到 180dp，卡片整体一屏放下；3) 曲线绘图与刻度沿用 b180 重写版（±20dB 刻度轴、0dB 中线、数值气泡、频率标签折叠）。",
-  "releaseNote": "b181 只调布局尺寸，不动 DSP 协议与曲线算法",
-  "publishedAt": "2026-12-20"
+  "changelog": "1) 调音页 ± 微调按钮 48x55.7dp → 44x36dp，选中频段行不再把均衡器卡片顶出屏幕；2) 均衡器图表 200dp → 180dp，整卡一屏放下；3) 曲线算法与 dB 刻度沿用 b180 重写版。",
+  "releaseNote": "b181 仅调布局尺寸，未动 DSP 协议与曲线算法",
+  "publishedAt": "2026-12-20",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.106.2-b181-debug.apk"
 }
