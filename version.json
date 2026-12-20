@@ -1,19 +1,20 @@
 {
-  "versionCode": 175,
-  "versionName": "0.105.0",
+  "versionCode": 178,
+  "versionName": "0.105.3",
   "publishedAt": "2026-12-20",
   "minVersionCode": 1,
-  "apkPath": "GD460Probe-v0.105.0-b175-debug.apk",
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.105.0-b175-debug.apk",
-  "apkSha256": "C5593F34D1C8DE0086A2E9779FEA1AD0F398FAC412AB5673B219A325A20A0728",
-  "apkSize": 5642904,
+  "apkPath": "GD460Probe-v0.105.3-b178-debug.apk",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/gd460probe-ver/main/apk/GD460Probe-v0.105.3-b178-debug.apk",
+  "apkSha256": "B4289FA0F3B9807BE6D9881F8CB5B6BC31590E8CAE00453E03480D568A56F849",
+  "apkSize": 5644036,
   "changelog": [
-    "修「频谱·播放抓取」从上线起就一直失败的问题：Android 14+ 要求取屏幕投射授权时，mediaProjection 类型前台服务必须已经在运行；旧代码是先申请服务、下一行立刻取投影，服务还没起来，必然抛 SecurityException",
-    "改法：把 getMediaProjection 搬进前台服务内部——onCreate 先 startForeground，onStartCommand 里才取投影，取到后回调界面再启动抓取；并按 Android 14 要求补上 MediaProjection.registerCallback",
-    "主界面频谱「音源·播放抓取」和蓝牙音频实验室「③ 播放抓取」共用这一条链路，两处一起修好",
-    "不再假装成功：取授权失败会明确提示原因（取投射授权失败：…）并把音源退回系统混音，不再只在日志里留一行、界面看起来像没事",
-    "留痕更清楚：成功写 PROJECTION_READY，失败写 [ERROR] PROJECTION_FAIL，系统回收授权写 PROJECTION_STOP，都能随日志回传",
-    "本版只动播放抓取这一条链路：调音、写入、曲线、预设、日志回传逻辑与 b174 完全一致；0x96 音效槽仍永久暂缓"
+    "真正修好「频谱·播放抓取」：根因是服务里写 `if (code < 0)` 判失败，而 RESULT_OK 恰好等于 -1——合法的成功码被当成失败拒掉了，所以这个音源从 v0.79.0 上线起一次都没成功过（b175 修的时序是对的，但还卡在这一关）",
+    "改为与 Activity.RESULT_OK 严格比较；授权结果 Intent 改在同一进程内存里直接交给服务，不再靠 Intent extra 二次传递（实测那一跳里投射令牌会丢，服务侧拿到 null）",
+    "真机验证：M2102K1C / Android 14 上 PROJECTION_READY 出现，音源标签显示「音源·播放抓取」，边放粉红噪声边看频谱柱有真实幅度",
+    "扫描连接 DSP 不再乱连设备：以前命中不到规则时会连「扫到的第一台」，实测在车里连上了 GPS 记录仪 TL_GPSJLXW_148616 再报断开；现在没命中就按信号强弱列出设备让你自己点，点哪台连哪台",
+    "扫描列表排序改按 RSSI 从强到弱（离得最近的那台在最上面），最多列 20 台，避免车上几十台设备翻半天",
+    "调音、写入、曲线、预设、日志回传逻辑与 b175 完全一致；0x96 音效槽仍永久暂缓",
+    "日志回传本版复验通过：手动「立即回传日志」HTTP 201、503ms、3 条，服务器 /log/gd460 已收到 gd460_177/gd460_178 两批"
   ],
   "note": "GD460Pro 独立版本清单，镜像自公开仓库 gd460probe-ver；本文件只含版本信息与公开 APK 地址，不含源码、密钥或任何敏感数据；下载与安装仅在用户点击后触发。"
 }
